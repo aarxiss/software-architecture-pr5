@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<ItemGroup><ProjectReference Include="../CourseDemo.Domain/CourseDemo.Domain.csproj" /></ItemGroup>
+</Project>
